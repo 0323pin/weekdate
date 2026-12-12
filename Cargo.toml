@@ -6,7 +6,7 @@ license = "MIT"
 description = "Add week number to date field on macOS menubar"
 
 [[bin]]
-name = "weekbar"
+name = "weekd"
 path = "src/main.rs"
 
 [dependencies]
