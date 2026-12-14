@@ -1,6 +1,6 @@
 [package]
 name = "weekbar"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 license = "MIT"
 description = "Add week number to date field on macOS menubar"
@@ -11,4 +11,4 @@ path = "src/main.rs"
 
 [dependencies]
 tao = "0.38"
-tray-icon = "0.27"
+tray-icon = "0.28"
